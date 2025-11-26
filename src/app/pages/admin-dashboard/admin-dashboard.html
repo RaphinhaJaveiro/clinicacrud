@@ -1,0 +1,47 @@
+<div class="dashboard-container">
+  <header class="dash-header">
+    <h2>📂 Gestão de Pacientes</h2>
+    <button class="btn-novo" routerLink="/novo-paciente">+ Novo Paciente</button>
+  </header>
+
+  <div class="tabela-card">
+    <table class="tabela-custom">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nome</th>
+          <th>CPF</th>
+          <th>E-mail</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+     <tbody>
+        <tr *ngFor="let p of pacientes">
+          <td>{{ p.id }}</td>
+          
+          <td>
+            <strong>{{ p.nome }}</strong>
+          </td>
+          
+          <td>{{ p.cpf }}</td>
+          
+          <td>{{ p.email }}</td>
+          
+          <td class="actions">
+            <button class="btn-edit" [routerLink]="['/editar-paciente', p.id]">
+              ✏️
+            </button>
+            
+            <button class="btn-delete" (click)="excluirPaciente(p.id)">
+              🗑️
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div *ngIf="pacientes.length === 0" class="empty-state">
+      <p>Nenhum paciente cadastrado.</p>
+    </div>
+  </div>
+</div>

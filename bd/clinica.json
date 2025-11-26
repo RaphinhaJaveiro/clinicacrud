@@ -1,0 +1,21 @@
+{
+  "medicos": [
+    {
+      "id": "1",
+      "nome": "Dr. Gregory House",
+      "crm": "12345-SP",
+      "especialidade": "Diagnóstico",
+      "email": "house@corpu.com",
+      "senha": "123"
+    },
+    {
+      "id": "2",
+      "nome": "Dra. Meredith Grey",
+      "crm": "54321-SP",
+      "especialidade": "Cirurgia Geral",
+      "email": "grey@corpu.com",
+      "senha": "123"
+    }
+  ],
+  "pacientes": []
+}

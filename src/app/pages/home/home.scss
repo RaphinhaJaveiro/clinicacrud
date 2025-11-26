@@ -1,0 +1,74 @@
+.home-container {
+  /* Banner com imagem de fundo (URL placeholder de medicina) */
+  .hero {
+    background: linear-gradient(rgba(0, 45, 92, 0.7), rgba(0, 45, 92, 0.7)), 
+                url('https://images.unsplash.com/photo-1538108149393-fbbd81895907?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+
+    h2 { font-size: 2.5rem; margin-bottom: 10px; }
+    p { font-size: 1.2rem; margin-bottom: 25px; }
+    
+    .btn-cta {
+      background-color: #ff6600; /* Laranja para destaque */
+      color: white;
+      padding: 15px 30px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: transform 0.2s;
+      
+      &:hover { transform: scale(1.05); }
+    }
+  }
+
+  .especialidades {
+    padding: 50px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    h3 { color: #002d5c; font-size: 2rem; margin-bottom: 40px; }
+
+    .cards-grid {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 250px;
+      transition: transform 0.3s;
+
+      &:hover { transform: translateY(-10px); }
+
+      .icon { font-size: 3rem; margin-bottom: 15px; }
+      h4 { color: #002d5c; margin-bottom: 10px; }
+      p { color: #666; font-size: 0.9rem; margin-bottom: 20px; }
+      
+      button {
+        background: transparent;
+        border: 1px solid #002d5c;
+        color: #002d5c;
+        padding: 8px 20px;
+        border-radius: 20px;
+        cursor: pointer;
+        font-weight: bold;
+        &:hover { background: #002d5c; color: white; }
+      }
+    }
+  }
+}

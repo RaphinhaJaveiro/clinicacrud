@@ -1,0 +1,96 @@
+/* Nova Paleta: Azul Acinzentado e Clean */
+$primary-blue: #4a6fa5; /* Azul acinzentado elegante */
+$light-blue: #e8f0f6;   /* Fundo azul bem clarinho */
+$dark-gray: #4a4a4a;
+$white: #ffffff;
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Barra do Topo */
+.top-bar {
+  background-color: $light-blue; /* Fundo azulzinho claro */
+  color: $primary-blue;
+  font-size: 0.85rem;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+
+  span { margin-right: 20px; font-weight: 600; }
+  
+  .whatsapp-link {
+    color: $primary-blue;
+    text-decoration: none;
+    font-weight: bold;
+  }
+}
+
+/* Navbar */
+.navbar {
+  background-color: $white;
+  box-shadow: 0 4px 15px rgba(74, 111, 165, 0.1); /* Sombra azulada suave */
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  .logo h1 {
+    color: $primary-blue;
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+
+    a {
+      text-decoration: none;
+      color: $dark-gray;
+      font-weight: 500;
+      transition: color 0.3s;
+
+      &:hover { color: $primary-blue; }
+    }
+  }
+
+  .actions { display: flex; gap: 15px; }
+
+  /* Botões Clean */
+  .btn-medico {
+    background: transparent;
+    color: $primary-blue;
+    border: 1px solid $primary-blue;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover { background: $light-blue; }
+  }
+
+  .btn-paciente {
+    background-color: $primary-blue;
+    color: $white;
+    border: 1px solid $primary-blue;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover { opacity: 0.9; }
+  }
+}

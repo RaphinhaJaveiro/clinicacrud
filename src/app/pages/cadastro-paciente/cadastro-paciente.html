@@ -1,0 +1,27 @@
+<div class="cadastro-container">
+  <div class="form-card">
+    <h2>{{ modoEdicao ? 'Editar Paciente' : 'Novo Paciente' }}</h2>
+    
+    <form (submit)="salvar()">
+      <div class="input-group">
+        <label>Nome Completo</label>
+        <input type="text" [(ngModel)]="paciente.nome" name="nome" required placeholder="Ex: Maria Souza">
+      </div>
+
+      <div class="input-group">
+        <label>CPF</label>
+        <input type="text" [(ngModel)]="paciente.cpf" name="cpf" required placeholder="000.000.000-00">
+      </div>
+
+      <div class="input-group">
+        <label>E-mail</label>
+        <input type="email" [(ngModel)]="paciente.email" name="email" required placeholder="email@exemplo.com">
+      </div>
+
+      <div class="buttons">
+        <button type="button" class="btn-cancelar" (click)="cancelar()">Cancelar</button>
+        <button type="submit" class="btn-salvar">Salvar Paciente</button>
+      </div>
+    </form>
+  </div>
+</div>

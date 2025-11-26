@@ -1,0 +1,46 @@
+<div class="login-container">
+  <div class="login-card">
+    <h2>Acesso ao Sistema</h2>
+    <p class="subtitle">Bem-vindo à Córpu Clínica</p>
+
+    <div class="toggle-perfil">
+      <button 
+        [class.active]="tipoUsuario === 'medicos'" 
+        (click)="tipoUsuario = 'medicos'">
+        🩺 Sou Médico
+      </button>
+      <button 
+        [class.active]="tipoUsuario === 'pacientes'" 
+        (click)="tipoUsuario = 'pacientes'">
+        👤 Sou Paciente
+      </button>
+    </div>
+
+    <form (submit)="$event.preventDefault(); entrar()">
+      <div class="input-group">
+        <label>E-mail</label>
+        <input type="email" placeholder="ex: house@corpu.com" 
+               (input)="atualizarEmail($event)">
+      </div>
+
+      <div class="input-group">
+        <label>Senha</label>
+        <input type="password" placeholder="Digite sua senha" 
+               (input)="atualizarSenha($event)">
+      </div>
+
+      <button type="submit" class="btn-entrar">
+        Entrar como {{ tipoUsuario === 'medicos' ? 'Médico' : 'Paciente' }}
+      </button>
+    </form>
+    
+    <div class="register-link" style="margin-top: 25px; font-size: 0.9rem; border-top: 1px solid #eee; padding-top: 20px;">
+      <span style="color: #666;">Ainda não tem cadastro?</span><br>
+      <a routerLink="/novo-paciente" style="color: #4a6fa5; font-weight: bold; text-decoration: none; cursor: pointer;">
+        Crie sua conta aqui
+      </a>
+    </div>
+
+    <p class="error-msg" *ngIf="mensagemErro">{{ mensagemErro }}</p>
+  </div>
+</div>

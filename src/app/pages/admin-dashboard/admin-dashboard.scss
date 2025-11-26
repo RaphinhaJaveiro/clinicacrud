@@ -1,0 +1,82 @@
+.dashboard-container {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+
+  h2 { color: #4a6fa5; margin: 0; }
+
+  .btn-novo {
+    background-color: #4a6fa5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover { background-color: #3b5a85; }
+  }
+}
+
+.tabela-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  overflow: hidden; /* Arredonda a tabela junto */
+}
+
+.tabela-custom {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+
+  thead {
+    background-color: #f8f9fa;
+    tr th {
+      padding: 15px 20px;
+      color: #666;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border-bottom: 2px solid #eef2f7;
+    }
+  }
+
+  tbody tr {
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.2s;
+
+    &:hover { background-color: #fbfbfb; }
+
+    td {
+      padding: 15px 20px;
+      color: #444;
+      font-size: 0.95rem;
+    }
+  }
+}
+
+.actions button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1.1rem;
+  margin-right: 10px;
+  transition: transform 0.2s;
+
+  &:hover { transform: scale(1.2); }
+  &.btn-delete:hover { filter: grayscale(100%) brightness(80%) sepia(100%) hue-rotate(-50deg) saturate(600%) contrast(0.8); } /* Gambiarra pra ficar vermelho no hover rs */
+}
+
+.empty-state {
+  padding: 40px;
+  text-align: center;
+  color: #999;
+}
