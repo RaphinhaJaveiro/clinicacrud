@@ -1,3 +1,27 @@
+# Corpu Clínica - Sistema de Gestão
+
+Projeto desenvolvido em Angular 18+ para a disciplina de Projeto Integrador: Desenvolvimento de Sistemas Estruturados.
+Sistema SPA com CRUD completo de pacientes e autenticação simulada.
+
+## Como rodar o projeto
+
+1. Instale as dependências:
+npm install
+
+2. Instale o JSON Server (se não tiver):
+npm install -g json-server
+
+3. Rode o Backend (em um terminal):
+json-server --watch bd/clinica.json
+
+4. Rode o Frontend (em outro terminal):
+ng serve --open
+
+
+
+
+
+
 # Corpuclinica
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
